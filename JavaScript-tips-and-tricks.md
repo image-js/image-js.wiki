@@ -14,7 +14,7 @@ Unlike a lot a programming languages, JavaScript only has one number type. All n
 
 ### Bitwise operators
 In JavaScript, the [bitwise operators](https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/Operators/Bitwise_Operators) always convert the operands to 32-bit integers before the operation.  
-This property can be used to cast a number to int (if the number is smaller than 2^32-1):
+This property can be used to cast a number to int (if the number is smaller than 2^32):
 ```js
 var a = 3.65;
 a | 0; // 3
