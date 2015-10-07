@@ -21,4 +21,4 @@ a | 0; // 3
 var b = -12.694;
 b | 0; // -12
 ```
-It is similar to Math.floor for positive numbers under 2^31 but is faster. On the other hand it does not give the same results for negative numbers than Math.floor !
+It is similar to Math.floor for positive numbers under 2^31 but is faster. On the other hand it does not give the same results for negative numbers than Math.floor that gives always the value under the current number and so Math.floor(-12.694) yields to -13!
